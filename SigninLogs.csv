@@ -1,5 +1,6 @@
-TimeGenerated,UserPrincipalName,IPAddress,Location,ResultType,ResultDescription,ClientAppUsed,
-2023-10-23T08:52:00Z,daniel.reeves@claudora.io,82.14.55.10,London,GB,0,Success,Mobile Apps and Desktop clients
-2023-10-23T08:55:00Z,daniel.reeves@claudora.io,105.112.33.89,Lagos,NG,0,Success,Mobile Apps and Desktop clients
-2023-10-23T08:58:00Z,daniel.reeves@claudora.io,105.112.33.89,Lagos,NG,0,Success,Exchange ActiveSync
-2023-10-23T09:05:00Z,daniel.reeves@claudora.io,105.112.33.89,Lagos,NG,0,Success,Office 365 SharePoint Online
+   TimeGenerated,UserPrincipalName,IPAddress,Location,ResultType,ClientAppUsed,Latitude,Longitude
+      2023-10-23T08:00:00Z,alice.smith@claudora.io,82.14.55.11,London,0,Mobile,51.5074,-0.1278
+   2023-10-23T08:52:00Z,daniel.reeves@claudora.io,82.14.55.10,London,0,Mobile,51.5074,-0.1278
+   2023-10-23T08:55:00Z,daniel.reeves@claudora.io,105.112.33.89,Lagos,0,Mobile,6.5244,3.3792
+   2023-10-23T08:58:00Z,daniel.reeves@claudora.io,105.112.33.89,Lagos,0,Exchange,6.5244,3.3792
+   2023-10-23T09:05:00Z,daniel.reeves@claudora.io,105.112.33.89,Lagos,0,SharePoint,6.5244,3.3792
